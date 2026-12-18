@@ -1,0 +1,25 @@
+{
+  "title": "C 语言题库",
+  "brand": "C 语言",
+  "brandMark": "C",
+  "subtitle": "C 语言 · 刷题与模拟考试",
+  "kicker": "C LANGUAGE · PRACTICE",
+  "footer": "题库依据 C 语言单选题、多选题整理 · 共 {total} 题 · 每题 {score} 分",
+  "storagePrefix": "c_language_bank_v1",
+  "defaultTotal": 50,
+  "scorePerQuestion": 2,
+  "parts": [
+    "单选·一、程序结构与编译链接",
+    "单选·二、标识符与关键字",
+    "单选·三、数据类型、常量与表达式",
+    "单选·四、输入输出与字符处理",
+    "单选·五、分支与 switch",
+    "单选·六、循环与流程控制",
+    "单选·七、数组",
+    "多选·一、C 程序的基础概念",
+    "多选·二、标识符的合法性",
+    "多选·三、常量与数据类型",
+    "多选·四、语句与流程控制",
+    "多选·五、数组"
+  ]
+}
